@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Sceau: verified files for agency nurses and PSWs</title>
+<meta name="description" content="Sceau gives each agency nurse and PSW one verified file on their phone, for care homes to check. A working prototype, made for long-term care in Ontario.">
+<link rel="canonical" href="https://sceau.org/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/touch.png">
+<meta name="theme-color" content="#521127">
+<meta property="og:title" content="Sceau: safer credentials, and less time spent on them">
+<meta property="og:description" content="One verified file on each nurse’s and PSW’s phone, for care homes to check.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sceau.org/">
+<meta property="og:image" content="https://sceau.org/img/share.png">
+<meta property="og:image:alt" content="The Sceau symbol and name on burgundy">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light;--b:#5a1229;--d:#521127;--ink:#1d1d1f;--dim:#5f5f66;--paper:#f5f5f7;--line:#d2d2d7}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:18px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue","Segoe UI",Roboto,Arial,sans-serif;letter-spacing:-.014em;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+.w{width:min(1080px,100% - 48px);margin-inline:auto}
+h1,h2{font-weight:600;letter-spacing:-.03em;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,60px)}h2{font-size:clamp(28px,3.4vw,38px)}
+p{text-wrap:pretty}
+a{color:var(--b);text-underline-offset:3px;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid #b27f91;outline-offset:3px;border-radius:4px}
+img{display:block;width:100%;height:auto}
+
+.top{background:var(--d);color:#fff;overflow:hidden}
+.top .w{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:72px}
+.name{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding-top:28px;font-size:21px;font-weight:600;letter-spacing:-.02em}
+.name svg{width:32px;height:32px}
+.say{align-self:center;padding:56px 0 80px}
+.say p{font-size:clamp(19px,2vw,22px);line-height:1.42;color:#ecd9df;margin:22px 0 32px;max-width:31em}
+.btn{display:inline-block;background:#fff;color:var(--b);font-weight:600;text-decoration:none;padding:13px 22px;border-radius:12px}
+.btn:hover{background:#f3e6ea}
+.phone{border:9px solid #111113;border-radius:46px;overflow:hidden;box-shadow:0 0 0 1px #48484a}
+.top .phone{width:min(330px,100%);justify-self:center;margin:24px 0 -210px;height:min-content}
+
+.step{padding:104px 0 0}
+.step h2{margin-bottom:14px}.step p,.say2 p{max-width:34em}
+.step p+p{margin-top:12px}
+.wide{margin-top:40px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;margin-top:104px}
+.pair h2{margin-bottom:14px}
+.pair>div{display:grid;grid-template-rows:subgrid;grid-row:span 2;gap:36px}
+.pair .phone{width:min(330px,100%)}
+.cap{color:var(--dim);font-size:15px;margin-top:28px}
+
+.safe{background:var(--paper);margin-top:104px;padding:88px 0}
+.safe dl{margin-top:36px;border-top:1px solid var(--line)}
+.safe dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 72px;padding:20px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600}dd{max-width:36em}
+.now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;padding:96px 0}
+.now h2{margin-bottom:16px}.now p+p{margin-top:12px}
+.talk{background:var(--d);color:#fff;padding:80px 0}
+.talk p{color:#ecd9df;max-width:34em;margin:16px 0 26px}
+.talk a{color:#fff;font-size:clamp(22px,3vw,30px);font-weight:600;letter-spacing:-.02em}
+footer{padding:28px 0 40px;font-size:15px;color:var(--dim)}
+footer p+p{margin-top:6px}
+@media(max-width:760px){
+body{font-size:17px}
+.top .w,.pair,.now{grid-template-columns:minmax(0,1fr)}
+.say{padding:52px 0 40px}.top .phone{width:min(300px,86%);margin:8px 0 -230px}
+.step,.pair{padding-top:0;margin-top:72px}.pair{gap:72px}.pair .phone{width:min(300px,86%);margin-inline:auto}
+.pair>div{gap:28px}
+.wide{width:min(300px,86%);margin:28px auto 0;border:9px solid #111113;border-radius:46px}
+.safe{margin-top:72px;padding:64px 0}.safe dl div{grid-template-columns:minmax(0,1fr)}
+.now{gap:52px;padding:72px 0}.talk{padding:64px 0}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+<div class="name"><svg viewBox="8 8 84 84" aria-hidden="true"><path fill="#fff" d="M74.43 15.83C68.65 15.29 63.06 15.24 57.86 15.71C52.67 16.18 47.87 17.18 43.64 18.83C39.41 20.48 35.73 22.80 33.03 26.03C30.33 29.26 28.75 33.44 28.75 38.00C28.75 44.02 32.18 48.70 36.35 50.87C40.52 53.03 45.13 53.58 49.38 54.20C53.63 54.83 57.52 55.53 59.73 56.68C61.93 57.82 62.75 58.52 62.75 62.00C62.75 65.18 61.73 67.36 59.63 69.40C57.54 71.44 54.18 73.21 49.81 74.38C45.44 75.56 40.10 76.15 34.26 76.11C28.41 76.07 22.06 75.40 15.63 74.15A42 42 0 0 1 74.43 15.83ZM84.37 25.85C77.94 24.60 71.59 23.93 65.74 23.89C59.90 23.85 54.56 24.44 50.19 25.62C45.82 26.79 42.46 28.56 40.37 30.60C38.27 32.64 37.25 34.82 37.25 38.00C37.25 41.48 38.07 42.18 40.27 43.32C42.48 44.47 46.37 45.17 50.62 45.80C54.87 46.42 59.48 46.97 63.65 49.13C67.82 51.30 71.25 55.98 71.25 62.00C71.25 66.56 69.67 70.74 66.97 73.97C64.27 77.20 60.59 79.52 56.36 81.17C52.13 82.82 47.33 83.82 42.14 84.29C36.94 84.76 31.35 84.71 25.57 84.17A42 42 0 0 0 84.37 25.85Z"/></svg>Sceau</div>
+<div class="say">
+<h1>Safer credentials, and less time spent on them</h1>
+<p>Sceau gives each agency nurse and PSW one verified file on their phone, for care homes to check at the start of a shift. It is a working prototype, made for long-term care in Ontario.</p>
+<a class="btn" href="mailto:michael@sceau.org">Email us</a>
+</div>
+<div class="phone"><img src="img/file.webp" width="786" height="1704" alt="The phone app. A burgundy card for Sarah Chen, registered nurse, says all six documents are current."></div>
+</div></header>
+<main>
+<section class="step w">
+<h2>The agency checks and signs each document</h2>
+<p>Your team verifies a document, and Sceau adds the agency’s digital signature. One list shows who is ready, what is about to expire and what has been stopped, while there is still time to fix it before the shift.</p>
+<div class="wide"><picture><source media="(max-width:760px)" srcset="img/agency-phone.webp" width="786" height="1520"><img src="img/agency.webp" width="2360" height="1520" loading="lazy" alt="The agency’s list of workers, with a status for each of six documents, the next first shift, and whether each person is ready."></picture></div>
+</section>
+<section class="pair w">
+<div><div><h2>The worker decides what is shared</h2>
+<p>The worker scans a code at the home’s front desk. The phone shows who is asking, what they will see and what stays private. Nothing is sent until the worker approves.</p></div>
+<div class="phone"><img src="img/ask.webp" width="786" height="1704" loading="lazy" alt="A file request from Alder Grove Care Home. It lists six documents they will see and details that stay private, such as date of birth."></div></div>
+<div><div><h2>The home sees what matters</h2>
+<p>The home sees whether the file covers what Ontario asks for, and whether anything was altered, expired or cancelled. Staff still match photo ID, and the home makes the final decision.</p></div>
+<div class="phone"><img src="img/home.webp" width="786" height="1704" loading="lazy" alt="The care home’s result: file complete, with six documents checked and a reminder to match photo ID."></div></div>
+</section>
+<p class="cap w">Screens from the working prototype. The people, agency and homes are made up.</p>
+
+<section class="safe"><div class="w">
+<h2>What makes it safer</h2>
+<dl>
+<div><dt>Harder to fake</dt><dd>Each document carries the agency’s digital signature. If anyone alters it, the home’s check fails, however real it looks.</dd></div>
+<div><dt>Harder to reuse</dt><dd>A file is locked to the worker’s own phone, so a copy does not pass.</dd></div>
+<div><dt>Quick to stop</dt><dd>When an agency cancels a document, it fails the next check.</dd></div>
+<div><dt>Open to inspection</dt><dd>In our demo, the public identity records of the made-up organizations are timestamped on Bitcoin’s blockchain, so later changes show. No worker information goes on it. <a href="https://demo.sceau.org">See the demo records</a></dd></div>
+</dl>
+</div></section>
+
+<section class="now w">
+<div><h2>Where we are</h2>
+<p>Sceau is a working prototype. It is not ready for real worker records, and it has not had an outside security review.</p>
+<p>We are planning pilots with Ontario staffing agencies and the care homes they serve. Before that, we want to learn how you handle documents today.</p></div>
+<div><h2>Where this is going</h2>
+<p>We are starting with healthcare. Our long-term goal is wider: in time, no one should have to hand over their ID.</p>
+<p>When someone needs proof, they ask, you approve, and they get an answer confirmed by the organization that issued it, without seeing details they don’t need.</p></div>
+</section>
+
+<section class="talk"><div class="w">
+<h2>Do you place or schedule agency staff?</h2>
+<p>Tell us what takes the most time and what worries you. A short conversation helps, even if you never use Sceau.</p>
+<a href="mailto:michael@sceau.org">michael@sceau.org</a>
+</div></section>
+</main>
+<footer class="w">
+<p>Sceau is French for “seal” and is pronounced “so”.</p>
+<p>This site has no cookies, forms or visitor tracking. It is hosted by GitHub, which <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitors’ IP addresses for security</a>.</p>
+</footer>
+</body>
+</html>
